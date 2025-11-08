@@ -1,0 +1,16 @@
+<div class="container">
+  <h1>{{ title }}</h1>
+  <form #loginForm="ngForm" (ngSubmit)="submit()">
+    <label>Email:</label>
+    <input type="email" name="email" [(ngModel)]="email" required />
+ 
+    <label>Password:</label>
+    <input type="password" name="password" [(ngModel)]="password" required />
+ 
+    <div *ngIf="errorMessage" class="error">{{ errorMessage }}</div>
+ 
+    <button type="submit">Login</button>
+    <button type="button" (click)="navigate()">Back</button>
+  </form>
+</div>
+ 

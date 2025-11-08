@@ -1,0 +1,39 @@
+.posts-list {
+  padding: 20px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+ 
+.posts-list h2 {
+  text-align: center;
+  color: #124d3c;
+  margin-bottom: 20px;
+}
+ 
+.posts-list ul {
+  list-style: none;
+  padding: 0;
+}
+ 
+.posts-list li {
+  background-color: #f5f5f5;
+  margin-bottom: 12px;
+  padding: 12px 16px;
+  border-radius: 6px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+ 
+.posts-list li:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+ 
+.posts-list a {
+  text-decoration: none;
+  color: #124d3c;
+  font-weight: bold;
+}
+ 
+.posts-list a:hover {
+  text-decoration: underline;
+}
